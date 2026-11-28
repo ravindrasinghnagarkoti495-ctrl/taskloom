@@ -1,7 +1,7 @@
 # taskloom
 
 [![CI](https://github.com/ravindrasinghnagarkoti495-ctrl/taskloom/actions/workflows/ci.yml/badge.svg)](https://github.com/ravindrasinghnagarkoti495-ctrl/taskloom/actions/workflows/ci.yml)
-![Python](https://img.shields.io/badge/python-3.9%2B-3776AB?logo=python&logoColor=white)
+![Python](https://img.shields.io/badge/python-3.10%2B-3776AB?logo=python&logoColor=white)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
 A small task queue for Python on top of Redis. Think of it as a mini Celery.
