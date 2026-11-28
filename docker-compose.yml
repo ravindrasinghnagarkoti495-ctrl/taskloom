@@ -1,0 +1,14 @@
+services:
+  redis:
+    image: redis:7-alpine
+    ports:
+      - "6379:6379"
+
+  worker:
+    build: .
+    environment:
+      TASKLOOM_REDIS_URL: redis://redis:6379/0
+    depends_on:
+      - redis
+    deploy:
+      replicas: 2
